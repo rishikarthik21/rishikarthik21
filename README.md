@@ -29,8 +29,6 @@ I’m just starting my journey into **Python, SQL, and data exploration**, and e
 ### 📂 Projects
 Here are a few projects I’m working on:  
 - **Student Performance Predictor**: Predicts scores based on hours studied using Python & Linear Regression  
-- *(Add more projects as you build them!)*  
-
 > More projects coming soon as I explore **data analysis** and **ML**  
 
 ---
