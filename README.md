@@ -35,8 +35,8 @@ Here are a few projects I’m working on:
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="Rishi's GitHub stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" alt="Rishi's GitHub streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rishikarthik21&show_icons=true&theme=tokyonight" alt="Rishi's GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rishikarthik21&theme=tokyonight" alt="Rishi's GitHub streak" />
 </p>
 
 ---
